@@ -1,139 +1,238 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Portfolio Fotográfico</title>
-  <!-- Google Fonts Montserrat -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css"/>
-  <style>
-    /* Ocultamos las flechas originales */
-    .anterior, .siguiente {
-      display: none;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotografía Profesional | Porfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
-        <h1>Marco Roure</h1>
+        <div class="logo">Marco Roure</div>
+        <nav>
+            <a href="#galeria">Coberturas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
     </header>
- 
-    <nav class="navbar">
-        <ul class="nav-links">
-          <li><a href="index.html">Galeria</a></li>
-          <li><a href="sobremi.html">Sobre mí</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-  
-   <section class="gallery">
-      <div class="photo"><img src="fotos al 80/DSC_2475.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_0140.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_8664.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_1539-2.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_1574-2.jpg" alt="Foto vertical" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_9699-2.jpg" alt="Foto vertical" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_2584.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_2709.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos/DSC_5714.jpg" alt="Foto vertical" /></div>
-      <div class="photo"><img src="fotos/DSC_7471.jpg" alt="Foto vertical" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_5877.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_3241.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_2804.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_2886.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_1775.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_3260.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_2860.jpg" alt="Foto vertical" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_5772.jpg" alt="Foto vertical" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_3661.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_3255.jpg" alt="Foto horizontal" /></div>
-      <div class="photo"><img src="fotos al 80/DSC_3867.jpg" alt="Foto vertical" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_3323.jpg" alt="Foto horizontal" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_5645.jpg" alt="Foto horizontal" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_4567.jpg" alt="Foto horizontal" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_5890.jpg" alt="Foto horizontal" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_9605.jpg" alt="Foto horizontal" /></div>
-      <div class="photo horizontal"><img src="fotos al 80/DSC_8163.jpg" alt="Foto horizontal" /></div>
+
+    <main>
+        <section class="hero">
+            <div class="carousel-container">
+                <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_0140.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_6591.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_6746.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_1696.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_5890.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_1539-2.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_8163.jpg');"></div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('fotos80/DSC_2709.jpg');"></div>
+
+            </div>
+            <div class="hero-content">
+                <h1>Capturando instantes</h1>
+                <p>Fotografía de autor | Córdoba, Argentina</p>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery-container">
+            <h2 class="section-title">COBERTURAS DESTACADAS</h2>
+            <div class="masonry-gallery">
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_9697.jpg" alt="DSC_DSC_9697" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_0140.jpg" alt="DSC_0140" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_5649.jpg" alt="DSC_5649" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+
+                 <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_6591.jpg" alt="DSC_6591" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_6746.jpg" alt="DSC_6746" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+                
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_2475.jpg" alt="DSC_2475" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+               
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_2804-2.jpg" alt="DSC_2804-2" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_2513.jpg" alt="DSC_2513" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_8163.jpg" alt="DSC_8163" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_3241.jpg" alt="DSC_3241" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_2860.jpg" alt="DSC_2860" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_3867.jpg" alt="DSC_3867" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+                
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_6746.jpg" alt="DSC_6746" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_3260.jpg" alt="DSC_3260" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_3323.jpg" alt="DSC_3323" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_3886.jpg" alt="DSC_3886" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_4567.jpg" alt="DSC_4567" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_5772.jpg" alt="DSC_5772" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_5877.jpg" alt="DSC_5877" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_5890.jpg" alt="DSC_5890" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_6425.jpg" alt="DSC_6425" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_8090.jpg" alt="DSC_8090" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_2886.jpg" alt="DSC_2886" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_8664.jpg" alt="DSC_8664" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_9605.jpg" alt="DSC_9605" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_9697.jpg" alt="DSC_9697" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_6591.jpg" alt="DSC_6591" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_5645.jpg" alt="DSC_5645" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_8760.jpg" alt="DSC_8760" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+                
+                <a href="#" class="gallery-item horizontal">
+                    <img src="fotos80/DSC_1696.jpg" alt="DSC_1696" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+                <a href="#" class="gallery-item">
+                    <img src="fotos80/DSC_3658.jpg" alt="DSC_3658" loading="lazy">
+                    <div class="overlay"><span>Ver foto</span></div>
+                </a>
+
+
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+    <div class="contact-container">
+        <h2>¿TRABAJAMOS JUNTOS?</h2>
+        <form id="contactForm">
+            <input type="text" name="nombre" placeholder="NOMBRE COMPLETO" required>
+            <input type="email" name="email" placeholder="CORREO ELECTRÓNICO" required>
+            <textarea name="mensaje" rows="5" placeholder="CUÉNTAME SOBRE TU PROYECTO..."></textarea>
+            <button type="submit" class="btn-submit">ENVIAR MENSAJE</button>
+        </form>
+        <p id="formResponse" style="display:none; margin-top:2rem;"></p>
+
+        <div class="contact-social">
+            <a href="https://wa.me/3513922430" target="_blank" rel="noopener">
+                WHATSAPP: 3513922430
+            </a>
+            <a href="https://instagram.com/marcoroure_" target="_blank" rel="noopener">
+                INSTAGRAM: @marcoroure_
+            </a>
+        </div>
+    </div>
     </section>
-    
-  <footer>
-    <p>&copy; 2025 Marco Roure - Todos los derechos reservados</p>
-  </footer>
-  
- <!-- Lightbox con navegación -->
-<div id="lightbox" class="lightbox">
-  <span class="cerrar">&times;</span>
-  <img class="lightbox-img" src="" alt="Imagen ampliada">
-</div>
+    </main>
 
-<script>
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.querySelector('.lightbox-img');
-  const cerrar = document.querySelector('.cerrar');
-  const imagenes = document.querySelectorAll('.photo img');
+    <!-- Visor de fotos ampliadas -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <span class="close-lightbox" aria-label="Cerrar">&times;</span>
+        <span class="prev-lightbox" aria-label="Anterior">&#10094;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <span class="next-lightbox" aria-label="Siguiente">&#10095;</span>
+        <div class="lightbox-counter" id="lightbox-counter"></div>
+    </div>
 
-  let indiceActual = 0;
-
-  function mostrarImagen(index) {
-    if (index < 0) index = imagenes.length - 1;
-    if (index >= imagenes.length) index = 0;
-    indiceActual = index;
-    lightboxImg.src = imagenes[indiceActual].src;
-    lightboxImg.alt = imagenes[indiceActual].alt;
-  }
-
-  imagenes.forEach((img, index) => {
-    img.addEventListener('click', () => {
-      lightbox.style.display = 'flex';
-      mostrarImagen(index);
-    });
-  });
-
-  cerrar.addEventListener('click', () => {
-    lightbox.style.display = 'none';
-  });
-
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) {
-      lightbox.style.display = 'none';
-    } else if (e.clientX < window.innerWidth / 2) {
-      mostrarImagen(indiceActual - 1);
-    } else if (e.clientX > window.innerWidth / 2) {
-      mostrarImagen(indiceActual + 1);
-    }
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (lightbox.style.display === 'flex') {
-      if (e.key === 'ArrowLeft') {
-        mostrarImagen(indiceActual - 1);
-      } else if (e.key === 'ArrowRight') {
-        mostrarImagen(indiceActual + 1);
-      } else if (e.key === 'Escape') {
-        lightbox.style.display = 'none';
-      }
-    }
-  });
-
-  // --- Swipe para mobile ---
-  let startX = 0;
-  lightbox.addEventListener('touchstart', (e) => {
-    startX = e.touches[0].clientX;
-  });
-
-  lightbox.addEventListener('touchend', (e) => {
-    let endX = e.changedTouches[0].clientX;
-    let diffX = startX - endX;
-
-    if (Math.abs(diffX) > 50) { // Sensibilidad swipe
-      if (diffX > 0) {
-        mostrarImagen(indiceActual + 1); // Swipe izquierda → siguiente
-      } else {
-        mostrarImagen(indiceActual - 1); // Swipe derecha → anterior
-      }
-    }
-  });
-</script>
+    <script src="script.js"></script>
 </body>
 </html>
